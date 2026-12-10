@@ -88,6 +88,7 @@ Type = { link = "BaseFg" }
 Special = { link = "BaseFg" }
 Delimiter = { link = "MutedFg" }
 Underlined = { fg = "fg1", gui = "underline" }
+Dimmed = { link = "MutedFg" }
 Error = { fg = "red", bg = "bg0", gui = "bold,inverse" }
 Todo = { link = "AccentBold" }
 Added = { fg = "green" }
@@ -110,7 +111,7 @@ DiagnosticUnderlineWarn = { link = "DiagnosticUnderlineError" }
 DiagnosticUnderlineInfo = { link = "DiagnosticUnderlineError" }
 DiagnosticUnderlineHint = { link = "DiagnosticUnderlineError" }
 DiagnosticUnderlineOk = { link = "DiagnosticUnderlineError" }
-DiagnosticUnnecessary = { link = "MutedFg" }
+DiagnosticUnnecessary = { link = "Dimmed" }
 
 # tree-sitter highlights (`:help treesitter-highlight-groups`) {{{2
 "@character.printf" = { link = "@string" }

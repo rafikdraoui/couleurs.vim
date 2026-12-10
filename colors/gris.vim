@@ -85,6 +85,7 @@ if &background ==# 'dark'
   hi! link Special BaseFg
   hi! link Delimiter MutedFg
   hi Underlined guifg=#ebdbb2 gui=underline
+  hi! link Dimmed MutedFg
   hi Error guifg=#fb4934 guibg=#1d2021 gui=bold,inverse
   hi! link Todo AccentBold
   hi Added guifg=#b8bb26
@@ -105,7 +106,7 @@ if &background ==# 'dark'
   hi! link DiagnosticUnderlineInfo DiagnosticUnderlineError
   hi! link DiagnosticUnderlineHint DiagnosticUnderlineError
   hi! link DiagnosticUnderlineOk DiagnosticUnderlineError
-  hi! link DiagnosticUnnecessary MutedFg
+  hi! link DiagnosticUnnecessary Dimmed
   hi! link @character.printf @string
   hi! link @comment.error @comment.todo
   hi! link @comment.note @comment.todo
@@ -218,6 +219,7 @@ else
   hi! link Special BaseFg
   hi! link Delimiter MutedFg
   hi Underlined guifg=#3c3836 gui=underline
+  hi! link Dimmed MutedFg
   hi Error guifg=#920006 guibg=#f9f5d7 gui=bold,inverse
   hi! link Todo AccentBold
   hi Added guifg=#79740e
@@ -238,7 +240,7 @@ else
   hi! link DiagnosticUnderlineInfo DiagnosticUnderlineError
   hi! link DiagnosticUnderlineHint DiagnosticUnderlineError
   hi! link DiagnosticUnderlineOk DiagnosticUnderlineError
-  hi! link DiagnosticUnnecessary MutedFg
+  hi! link DiagnosticUnnecessary Dimmed
   hi! link @character.printf @string
   hi! link @comment.error @comment.todo
   hi! link @comment.note @comment.todo
