@@ -99,17 +99,17 @@ Removed = { fg = "red" }
 DiagnosticError = { fg = "red" }
 DiagnosticWarn = { link = "DiagnosticError" }
 DiagnosticInfo = { link = "DiagnosticError" }
-DiagnosticHint = { link = "DiagnosticError" }
+DiagnosticHint = { link = "Dimmed" }
 DiagnosticOk = { link = "DiagnosticError" }
 DiagnosticSignError = { fg = "red", bg = "sign" }
 DiagnosticSignWarn = { link = "DiagnosticSignError" }
 DiagnosticSignInfo = { link = "DiagnosticSignError" }
-DiagnosticSignHint = { link = "DiagnosticSignError" }
+DiagnosticSignHint = { fg = "fg4", bg = "sign" }
 DiagnosticSignOk = { link = "DiagnosticSignError" }
 DiagnosticUnderlineError = { gui = "underline", guisp = "red" }
 DiagnosticUnderlineWarn = { link = "DiagnosticUnderlineError" }
 DiagnosticUnderlineInfo = { link = "DiagnosticUnderlineError" }
-DiagnosticUnderlineHint = { link = "DiagnosticUnderlineError" }
+DiagnosticUnderlineHint = { gui = "underline", guisp = "fg4" }
 DiagnosticUnderlineOk = { link = "DiagnosticUnderlineError" }
 DiagnosticUnnecessary = { link = "Dimmed" }
 

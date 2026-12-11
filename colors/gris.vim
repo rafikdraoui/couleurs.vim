@@ -94,17 +94,17 @@ if &background ==# 'dark'
   hi DiagnosticError guifg=#fb4934
   hi! link DiagnosticWarn DiagnosticError
   hi! link DiagnosticInfo DiagnosticError
-  hi! link DiagnosticHint DiagnosticError
+  hi! link DiagnosticHint Dimmed
   hi! link DiagnosticOk DiagnosticError
   hi DiagnosticSignError guifg=#fb4934 guibg=#282828
   hi! link DiagnosticSignWarn DiagnosticSignError
   hi! link DiagnosticSignInfo DiagnosticSignError
-  hi! link DiagnosticSignHint DiagnosticSignError
+  hi DiagnosticSignHint guifg=#a89984 guibg=#282828
   hi! link DiagnosticSignOk DiagnosticSignError
   hi DiagnosticUnderlineError gui=underline guisp=#fb4934
   hi! link DiagnosticUnderlineWarn DiagnosticUnderlineError
   hi! link DiagnosticUnderlineInfo DiagnosticUnderlineError
-  hi! link DiagnosticUnderlineHint DiagnosticUnderlineError
+  hi DiagnosticUnderlineHint gui=underline guisp=#a89984
   hi! link DiagnosticUnderlineOk DiagnosticUnderlineError
   hi! link DiagnosticUnnecessary Dimmed
   hi! link @character.printf @string
@@ -228,17 +228,17 @@ else
   hi DiagnosticError guifg=#920006
   hi! link DiagnosticWarn DiagnosticError
   hi! link DiagnosticInfo DiagnosticError
-  hi! link DiagnosticHint DiagnosticError
+  hi! link DiagnosticHint Dimmed
   hi! link DiagnosticOk DiagnosticError
   hi DiagnosticSignError guifg=#920006 guibg=#fbf1c7
   hi! link DiagnosticSignWarn DiagnosticSignError
   hi! link DiagnosticSignInfo DiagnosticSignError
-  hi! link DiagnosticSignHint DiagnosticSignError
+  hi DiagnosticSignHint guifg=#7c6f64 guibg=#fbf1c7
   hi! link DiagnosticSignOk DiagnosticSignError
   hi DiagnosticUnderlineError gui=underline guisp=#920006
   hi! link DiagnosticUnderlineWarn DiagnosticUnderlineError
   hi! link DiagnosticUnderlineInfo DiagnosticUnderlineError
-  hi! link DiagnosticUnderlineHint DiagnosticUnderlineError
+  hi DiagnosticUnderlineHint gui=underline guisp=#7c6f64
   hi! link DiagnosticUnderlineOk DiagnosticUnderlineError
   hi! link DiagnosticUnnecessary Dimmed
   hi! link @character.printf @string
