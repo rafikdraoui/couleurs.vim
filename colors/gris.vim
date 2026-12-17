@@ -114,6 +114,7 @@ if &background ==# 'dark'
   hi @markup.raw guifg=#83a598
   hi! link @punctuation.special @punctuation
   hi! link @string.documentation Comment
+  hi! link @string.special @string
   hi @string.special.url.comment guifg=#8ec07c gui=underline
   hi! link @tag.delimiter MutedFg
   hi! link @variable Identifier
@@ -248,6 +249,7 @@ else
   hi @markup.raw guifg=#076678
   hi! link @punctuation.special @punctuation
   hi! link @string.documentation Comment
+  hi! link @string.special @string
   hi @string.special.url.comment guifg=#427b58 gui=underline
   hi! link @tag.delimiter MutedFg
   hi! link @variable Identifier

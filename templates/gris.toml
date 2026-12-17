@@ -121,6 +121,7 @@ DiagnosticUnnecessary = { link = "Dimmed" }
 "@markup.raw" = { fg = "blue" }
 "@punctuation.special" = { link = "@punctuation" }
 "@string.documentation" = { link = "Comment" }
+"@string.special" = { link = "@string" }
 "@string.special.url.comment" = { fg = "aqua", gui = "underline" }
 "@tag.delimiter" = { link = "MutedFg" }
 "@variable" = { link = "Identifier" }
